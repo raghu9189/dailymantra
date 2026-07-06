@@ -7,7 +7,7 @@
  *   initParticles(count?)
  */
 
-function initParticles(count = 40) {
+export function initParticles(count = 40) {
   const container = document.getElementById('particles');
   if (!container) return;
 

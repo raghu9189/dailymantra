@@ -8,6 +8,9 @@
  * Never edit this file to add a mantra — edit js/data/mantras.js instead.
  */
 
+import { MANTRAS } from './data/mantras.js';
+import { getMantrasForGod } from './data/gods.js';
+
 /* ── Helpers ── */
 
 function nl2br(text) {
@@ -144,7 +147,7 @@ function renderAllSections() {
  * Render nav pills filtered to a specific god's mantras.
  * Called by godNav.js whenever a god is selected.
  */
-function renderMantraNavForGod(godId) {
+export function renderMantraNavForGod(godId) {
   const mantras = getMantrasForGod(godId);
   const nav     = document.getElementById('deity-nav');
   if (!nav) return;
@@ -152,6 +155,6 @@ function renderMantraNavForGod(godId) {
 }
 
 /** Entry point — pre-renders all sections */
-function renderApp() {
+export function renderApp() {
   renderAllSections();
 }

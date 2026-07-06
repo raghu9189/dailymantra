@@ -8,9 +8,11 @@
  *   initCounters()
  */
 
+import { MANTRAS } from './data/mantras.js';
+
 const counterState = {};
 
-function initCounters() {
+export function initCounters() {
   MANTRAS.forEach(mantra => {
     const { id, defaultTarget } = mantra;
 

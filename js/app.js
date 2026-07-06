@@ -15,6 +15,14 @@
  * This file never needs to change.
  */
 
+import { GODS } from './data/gods.js';
+import { MANTRAS } from './data/mantras.js';
+import { renderApp } from './renderer.js';
+import { initCounters } from './counter.js';
+import { initNav } from './nav.js';
+import { initGodNav } from './godNav.js';
+import { initParticles } from './particles.js';
+
 document.addEventListener('DOMContentLoaded', () => {
 
   // 1. Pre-render all mantra sections (god screen not shown yet)

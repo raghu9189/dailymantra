@@ -28,7 +28,7 @@
  * tips        : array of Telugu tip strings
  */
 
-const MANTRAS = [
+export const MANTRAS = [
   // ─── 1. Lord Shiva – Maha Mrityunjaya ───
   {
     id:            'shiva1',
@@ -37,7 +37,7 @@ const MANTRAS = [
     nameTE:        'మహా మృత్యుంజయ మంత్రం',
     badge:         'మహాదేవ • Mahadeva',
     theme:         'shiva',
-    image:         'shiva.png',
+    image:         'assets/images/shiva.png',
     navIcon:       '🔱',
     navLabel:      'Maha\nMrityunjaya',
     mantraTE:      'ఓం త్ర్యంబకం యజామహే\nసుగంధిం పుష్టివర్ధనం ।\nఉర్వారుకమివ బంధనాన్\nమృత్యోర్ముక్షీయ మామృతాత్ ॥',
@@ -86,7 +86,7 @@ const MANTRAS = [
     nameTE:        'ఓం నమః శివాయ',
     badge:         'పంచాక్షర మంత్రం',
     theme:         'shiva',
-    image:         'shiva.png',
+    image:         'assets/images/shiva.png',
     navIcon:       '🔱',
     navLabel:      'Om Namah\nShivaya',
     mantraTE:      'ఓం నమః శివాయ',
@@ -133,7 +133,7 @@ const MANTRAS = [
     nameTE:        'శ్రీ రామ జయ రామ జయ జయ రామ',
     badge:         'రామ నామ మంత్రం',
     theme:         'rama',
-    image:         'rama.png',
+    image:         'assets/images/rama.png',
     navIcon:       '🏹',
     navLabel:      'Sri\nRama',
     mantraTE:      'శ్రీ రామ జయ రామ జయ జయ రామ',
@@ -177,7 +177,7 @@ const MANTRAS = [
     nameTE:        'ఓం నమో భగవతే వాసుదేవాయ',
     badge:         'ద్వాదశాక్షర మంత్రం',
     theme:         'vishnu',
-    image:         'krishna.png',
+    image:         'assets/images/krishna.png',
     navIcon:       '🪷',
     navLabel:      'Krishna/\nVishnu',
     mantraTE:      'ఓం నమో భగవతే వాసుదేవాయ',
@@ -219,7 +219,7 @@ const MANTRAS = [
     nameTE:        'ఓం గం గణపతయే నమః',
     badge:         'విఘ్నేశ్వర మంత్రం',
     theme:         'ganesha',
-    image:         'ganesha.png',
+    image:         'assets/images/ganesha.png',
     navIcon:       '🐘',
     navLabel:      'Lord\nGanesha',
     mantraTE:      'ఓం గం గణపతయే నమః',
@@ -261,7 +261,7 @@ const MANTRAS = [
     nameTE:        'ఓం హనుమతే నమః',
     badge:         'హనుమాన్ మంత్రం',
     theme:         'hanuman',
-    image:         'hanuman.png',
+    image:         'assets/images/hanuman.png',
     navIcon:       '🌟',
     navLabel:      'Lord\nHanuman',
     mantraTE:      'ఓం హనుమతే నమః',
@@ -302,7 +302,7 @@ const MANTRAS = [
     nameTE:        'గాయత్రీ మంత్రం',
     badge:         'వేదమాత • Vedamata',
     theme:         'gayatri',
-    image:         'gayatri.png',
+    image:         'assets/images/gayatri.png',
     navIcon:       '🌞',
     navLabel:      'Gayatri\nMantra',
     mantraTE:      'ఓం భూర్భువః స్వః\nతత్ సవితుర్వరేణ్యం\nభర్గో దేవస్య ధీమహి\nధియో యో నః ప్రచోదయాత్॥',
@@ -358,7 +358,7 @@ const MANTRAS = [
     nameTE:        'హనుమాన్ గాయత్రీ మంత్రం',
     badge:         'హనుమాన్ గాయత్రీ',
     theme:         'hanuman',
-    image:         'hanuman.png',
+    image:         'assets/images/hanuman.png',
     navIcon:       '🐒',
     navLabel:      'Hanuman\nGayatri',
     mantraTE:      'ఓం ఆంజనేయాయ విద్మహే\nవాయుపుత్రాయ ధీమహి\nతన్నో హనుమాన్ ప్రచోదయాత్॥',
@@ -413,7 +413,7 @@ const MANTRAS = [
     nameTE:        'శుక్లాంబరధరం విష్ణుం',
     badge:         'గణేశ శ్లోకం',
     theme:         'ganesha',
-    image:         'ganesha.png',
+    image:         'assets/images/ganesha.png',
     navIcon:       '🐘',
     navLabel:      'Shuklambar-\nadharam',
     mantraTE:      'శుక్లాంబరధరం విష్ణుం\nశశివర్ణం చతుర్భుజం\nప్రసన్న వదనం ధ్యాయేత్\nసర్వ విఘ్నోపశాంతయే॥',
@@ -458,7 +458,7 @@ const MANTRAS = [
     nameTE:        'అగజానన పద్మార్కం',
     badge:         'గణేశ శ్లోకం',
     theme:         'ganesha',
-    image:         'ganesha.png',
+    image:         'assets/images/ganesha.png',
     navIcon:       '🐘',
     navLabel:      'Agajanana\nPadmarkam',
     mantraTE:      'అగజానన పద్మార్కం\nగజాననమహర్నిశం\nఅనేకదంతం భక్తానాం\nఏకదంతముపాస్మహే॥',
@@ -500,7 +500,7 @@ const MANTRAS = [
     nameTE:        'శ్రీ వక్రతుండ మహాకాయ',
     badge:         'గణేశ శ్లోకం',
     theme:         'ganesha',
-    image:         'ganesha.png',
+    image:         'assets/images/ganesha.png',
     navIcon:       '🐘',
     navLabel:      'Vakratunda\nMahakaya',
     mantraTE:      'శ్రీ వక్రతుండ మహాకాయ\nకోటి సూర్య సమప్రభ\nనిర్విఘ్నం కురు మే దేవ\nసర్వ కార్యేషు సర్వదా॥',
@@ -541,4 +541,199 @@ const MANTRAS = [
   // ═══════════════════════════════════════════════════════════════
   // ADD NEW MANTRAS BELOW THIS LINE — copy one block above and fill
   // ═══════════════════════════════════════════════════════════════
+
+  {
+    id:            'vishnu-shantakaram',
+    theme:         'vishnu',
+    number:        'మంత్రం - 12',
+    deity:         'Lord Vishnu',
+    nameTE:        'శాంతాకారం భుజగశయనం',
+    navLabel:      'శాంతాకారం\nShantakaram',
+    navIcon:       '🪷',
+    image:         'assets/images/vishnu.png',
+    badge:         'Supreme Peace',
+    mantraTE:      'శాంతాకారం భుజగశయనం పద్మనాభం సురేశం\nవిశ్వాధారం గగనసదృశం మేఘవర్ణం శుభాంగం\nలక్ష్మీకాంతం కమలనయనం యోగిహృద్ద్యానగమ్యం\nవందే విష్ణుం భవభయహరం సర్వలోకైకనాథం॥',
+    mantraEN:      'Shantakaram Bhujagashayanam Padmanabham Suresham\nVishvadharam Gagana Sadrisham Megha Varnam Shubhangam\nLakshmi Kantam Kamala Nayanam Yogi Hriddhyana Gamyam\nVande Vishnum Bhava Bhaya Haram Sarva Lokaika Natham',
+    largeText:     false,
+    defaultTarget: 11,
+    targets:       [1, 3, 11, 21],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం పూజ అనంతరం',
+      'సాయంత్రం',
+      'ఏకాదశి, వైకుంఠ ఏకాదశి, గురువారం రోజుల్లో'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 21, style: 'count-mid' }
+    ],
+    benefitsTE: [
+      'మనస్సుకు ప్రశాంతత కలుగుతుంది',
+      'ఒత్తిడి, ఆందోళన తగ్గుతాయి',
+      'శ్రీ మహావిష్ణువు అనుగ్రహం లభిస్తుంది',
+      'భక్తి మరియు ఆధ్యాత్మిక చింతన పెరుగుతుంది',
+      'కుటుంబంలో శాంతి, సౌఖ్యం కోసం ప్రార్థనగా పఠిస్తారు',
+      'ధ్యానంలో ఏకాగ్రత పెరుగుతుంది',
+      'భవభయం (జనన–మరణ చక్రం పట్ల భయం) నుండి విముక్తి కోసం ప్రార్థన'
+    ],
+    benefitsEN: [
+      'Brings inner peace and mental calmness',
+      'Helps reduce stress and anxiety',
+      'Invokes the blessings of Lord Vishnu',
+      'Deepens devotion and spiritual awareness',
+      'Traditionally recited for peace, harmony, and protection',
+      'Improves focus during meditation',
+      'Prays for freedom from the fear of worldly existence'
+    ],
+    tips: [
+      'శ్రీమహావిష్ణువు లేదా శ్రీమన్నారాయణుని చిత్రపటం ముందు జపిస్తే భక్తి మరింత పెరుగుతుంది',
+      'తులసి దళాలను సమర్పించి జపించడం వైష్ణవ సంప్రదాయంలో శుభప్రదంగా భావిస్తారు',
+      'ఈ శ్లోకాన్ని "ఓం నమో నారాయణాయ" లేదా "ఓం నమో భగవతే వాసుదేవాయ" మంత్రంతో కలిపి జపించవచ్చు',
+      'ఏకాదశి రోజున ఈ శ్లోకాన్ని పఠించడం ప్రత్యేకమైన భక్తి ఆచారంగా భావించబడుతుంది'
+    ],
+  },
+  {
+    id:            'krishna-vasudeva',
+    theme:         'vishnu',
+    number:        'మంత్రం - 13',
+    deity:         'Lord Krishna',
+    nameTE:        'వసుదేవసుతం దేవం',
+    navLabel:      'వసుదేవసుతం\nVasudeva Sutam',
+    navIcon:       '🪷',
+    image:         'assets/images/krishna-vasudeva.png',
+    badge:         'Dhyana Shloka',
+    mantraTE:      'వసుదేవసుతం దేవం కంసచాణూరమర్దనం ।\nదేవకీ పరమానందం కృష్ణం వందే జగద్గురుం ॥',
+    mantraEN:      'Vasudeva Sutam Devam Kamsa Chanura Mardanam\nDevaki Paramanandam Krishnam Vande Jagadgurum',
+    largeText:     true,
+    defaultTarget: 11,
+    targets:       [1, 3, 11, 21],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం పూజ అనంతరం',
+      'సాయంత్రం',
+      'బుధవారం, గురువారం, శ్రీకృష్ణ జన్మాష్టమి, ఏకాదశి రోజుల్లో'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 21, style: 'count-mid' }
+    ],
+    benefitsTE: [
+      'శ్రీకృష్ణుని అనుగ్రహం లభిస్తుంది',
+      'మనస్సుకు ప్రశాంతత కలుగుతుంది',
+      'భక్తి మరియు దైవానురాగం పెరుగుతాయి',
+      'జ్ఞానం, వివేకం అభివృద్ధి చెందుతాయి',
+      'ధర్మబుద్ధి మరియు మంచి నిర్ణయాలు తీసుకునే శక్తి పెరుగుతుంది',
+      'కుటుంబంలో శాంతి, ఆనందం కోసం భక్తులు ఈ శ్లోకాన్ని పఠిస్తారు'
+    ],
+    benefitsEN: [
+      'Invokes the blessings of Lord Krishna',
+      'Brings peace and serenity to the mind',
+      'Deepens devotion and love for God',
+      'Enhances wisdom and discernment',
+      'Encourages righteous thinking and better decision-making',
+      'Traditionally recited for peace and spiritual growth'
+    ],
+    tips: [
+      'శ్రీకృష్ణుని చిత్రపటం లేదా విగ్రహం ముందు జపించడం మంచిది',
+      'తులసి దళాలు సమర్పించి జపించడం వైష్ణవ సంప్రదాయంలో విశేషమైనది',
+      'ఈ శ్లోకం అనంతరం "ఓం నమో భగవతే వాసుదేవాయ" లేదా హరే కృష్ణ మహామంత్రం జపించవచ్చు',
+      'గీతా పారాయణం ముందు ఈ శ్లోకాన్ని పఠించడం కూడా ఆనవాయితీ'
+    ],
+  },
+  {
+    id:            'rama-rameti',
+    theme:         'rama',
+    number:        'మంత్రం - 14',
+    deity:         'Lord Rama',
+    nameTE:        'శ్రీ రామ రామ రామేతి',
+    navLabel:      'శ్రీ రామ రామ\nSri Rama Rama',
+    navIcon:       '🏹',
+    image:         'assets/images/rama-rameti.png',
+    badge:         'Rama Nama',
+    mantraTE:      'శ్రీ రామ రామ రామేతి రమే రామే మనోరమే ।\nసహస్రనామ తత్తుల్యం రామ నామ వరాననే ॥',
+    mantraEN:      'Sri Rama Rama Rameti Rame Rame Manorame\nSahasra Nama Tattulyam Rama Nama Varanane',
+    largeText:     true,
+    defaultTarget: 11,
+    targets:       [11, 21, 54, 108],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం స్నానం అనంతరం',
+      'సాయంత్రం',
+      'శ్రీరామ నవమి, ఏకాదశి, గురువారం, ఆదివారం రోజుల్లో'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 108, style: 'count-high' }
+    ],
+    benefitsTE: [
+      'మనస్సుకు ప్రశాంతత కలుగుతుంది',
+      'శ్రీరామునిపై భక్తి పెరుగుతుంది',
+      'ధర్మబుద్ధి మరియు సద్గుణాలు అభివృద్ధి చెందుతాయి',
+      'నెగటివ్ ఆలోచనలు తగ్గుతాయి',
+      'ఆత్మవిశ్వాసం మరియు సహనం పెరుగుతాయి',
+      'ఈ ఒక్క శ్లోకాన్ని జపించడం విష్ణు సహస్రనామ పారాయణ ఫలంతో సమానమైన మహిమను కలిగి ఉంది'
+    ],
+    benefitsEN: [
+      'Brings peace and serenity to the mind',
+      'Deepens devotion to Lord Rama',
+      'Cultivates righteousness and noble qualities',
+      'Helps reduce negative thoughts',
+      'Increases patience and inner strength',
+      'Chanting this verse with devotion is equivalent in merit to reciting the thousand names of Vishnu'
+    ],
+    tips: [
+      'శ్రీరాముని చిత్రపటం ముందు జపించడం భక్తిని పెంచుతుంది',
+      'అనంతరం "శ్రీ రామ జయ రామ జయ జయ రామ" మంత్రాన్ని 108 సార్లు జపించవచ్చు',
+      'రామ నవమి, ఏకాదశి మరియు ప్రతిరోజూ ఉదయం ఈ శ్లోకం పఠించడం మంచి ఆచారం',
+      'ఇది విష్ణు సహస్రనామం ముగింపులో వచ్చే ప్రసిద్ధ శ్లోకం'
+    ],
+  },
+  {
+    id:            'saraswati-namastubhyam',
+    theme:         'saraswati',
+    number:        'మంత్రం - 15',
+    deity:         'Goddess Saraswati',
+    nameTE:        'సరస్వతి నమస్తుభ్యం',
+    navLabel:      'సరస్వతి ప్రార్థన\nSaraswati Prarthana',
+    navIcon:       '🦢',
+    image:         'assets/images/saraswati.png',
+    badge:         'Prayer Shloka',
+    mantraTE:      'సరస్వతి నమస్తుభ్యం వరదే కామరూపిణి ।\nవిద్యారంభం కరిష్యామి సిద్ధిర్భవతు మే సదా ॥',
+    mantraEN:      'Saraswati Namastubhyam Varade Kamarupini\nVidyarambham Karishyami Siddhir Bhavatu Me Sada',
+    largeText:     true,
+    defaultTarget: 11,
+    targets:       [1, 3, 11, 21],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం చదువు ప్రారంభించే ముందు',
+      'పరీక్ష, ఇంటర్వ్యూ లేదా కొత్త విద్యను ప్రారంభించే ముందు',
+      'వసంత పంచమి (శ్రీ పంచమి) రోజున'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 21, style: 'count-mid' }
+    ],
+    benefitsTE: [
+      'విద్యలో ఏకాగ్రత పెరుగుతుంది',
+      'జ్ఞాపకశక్తి మెరుగుపడుతుంది',
+      'జ్ఞానం మరియు వివేకం అభివృద్ధి చెందుతాయి',
+      'వాక్పటిమ, మాటతీరు మెరుగుపడతాయి',
+      'కళలు, సంగీతం, సాహిత్యంలో అభివృద్ధికి దైవ అనుగ్రహం',
+      'చదువుపై ఆసక్తి మరియు ఆత్మవిశ్వాసం పెరుగుతాయి'
+    ],
+    benefitsEN: [
+      'Improves concentration in studies',
+      'Enhances memory and learning',
+      'Increases wisdom and understanding',
+      'Develops eloquence and communication skills',
+      'Seeks blessings for education, arts, and knowledge',
+      'Builds confidence in learning and examinations'
+    ],
+    tips: [
+      'చదువు ప్రారంభించే ముందు ఈ శ్లోకం పఠించడం మంచి ఆచారం',
+      'సరస్వతీ దేవి చిత్రపటం ముందు దీపం వెలిగించి జపించవచ్చు',
+      'తెలుపు లేదా పసుపు రంగు పూలు సమర్పించడం శుభప్రదంగా భావిస్తారు',
+      'ఈ శ్లోకం తరువాత "ఓం ఐం సరస్వత్యై నమః" మంత్రాన్ని 108 సార్లు జపించవచ్చు'
+    ],
+  },
 ];

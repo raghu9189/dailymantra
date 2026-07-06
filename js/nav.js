@@ -8,7 +8,7 @@
  *   initNav()
  */
 
-function initNav() {
+export function initNav() {
   // Event delegation: single listener on the nav element
   const nav = document.getElementById('deity-nav');
   if (!nav) return;

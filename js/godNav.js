@@ -9,9 +9,12 @@
  *   initGodNav()
  */
 
+import { GODS, getMantrasForGod } from './data/gods.js';
+import { renderMantraNavForGod } from './renderer.js';
+
 let activeGodId = null;
 
-function initGodNav() {
+export function initGodNav() {
   renderGodGrid();
   bindGodGridEvents();
   bindBackButton();
@@ -123,4 +126,4 @@ function showScreen(screenId) {
 }
 
 /** Expose active god for other modules */
-function getActiveGodId() { return activeGodId; }
+export function getActiveGodId() { return activeGodId; }

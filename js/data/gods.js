@@ -8,13 +8,15 @@
  * mantraCount is computed at runtime from MANTRAS array.
  */
 
-const GODS = [
+import { MANTRAS } from './mantras.js';
+
+export const GODS = [
   {
     id:     'shiva',
     name:   'Lord Shiva',
     nameTE: 'శివుడు',
     icon:   '🔱',
-    image:  'shiva.png',
+    image:  'assets/images/shiva.png',
     desc:   'The Destroyer & Transformer',
     descTE: 'సంహారకుడు & పరివర్తకుడు',
   },
@@ -23,7 +25,7 @@ const GODS = [
     name:   'Lord Rama',
     nameTE: 'శ్రీరాముడు',
     icon:   '🏹',
-    image:  'rama.png',
+    image:  'assets/images/rama.png',
     desc:   'The Divine King & Dharma Avatar',
     descTE: 'దైవ రాజు & ధర్మావతారుడు',
   },
@@ -32,7 +34,7 @@ const GODS = [
     name:   'Lord Vishnu / Krishna',
     nameTE: 'విష్ణువు / కృష్ణుడు',
     icon:   '🪷',
-    image:  'krishna.png',
+    image:  'assets/images/krishna.png',
     desc:   'The Preserver & Supreme Being',
     descTE: 'పాలకుడు & పరమాత్మ',
   },
@@ -41,7 +43,7 @@ const GODS = [
     name:   'Lord Ganesha',
     nameTE: 'గణపతి',
     icon:   '🐘',
-    image:  'ganesha.png',
+    image:  'assets/images/ganesha.png',
     desc:   'The Remover of Obstacles',
     descTE: 'విఘ్ననివారకుడు',
   },
@@ -50,7 +52,7 @@ const GODS = [
     name:   'Lord Hanuman',
     nameTE: 'హనుమంతుడు',
     icon:   '🌟',
-    image:  'hanuman.png',
+    image:  'assets/images/hanuman.png',
     desc:   'The Divine Devotee & Strength',
     descTE: 'దివ్య భక్తుడు & శక్తిమంతుడు',
   },
@@ -59,15 +61,24 @@ const GODS = [
     name:   'Goddess Gayatri',
     nameTE: 'గాయత్రీ దేవి',
     icon:   '🌞',
-    image:  'gayatri.png',
+    image:  'assets/images/gayatri.png',
     desc:   'Mother of the Vedas, Goddess of Wisdom',
     descTE: 'వేదమాత, జ్ఞానదేవత',
   },
 
+  {
+    id:     'saraswati',
+    name:   'Goddess Saraswati',
+    nameTE: 'సరస్వతీ దేవి',
+    icon:   '🦢',
+    image:  'assets/images/saraswati.png',
+    desc:   'Goddess of Knowledge & Arts',
+    descTE: 'చదువుల తల్లి, విద్యాదేవత',
+  },
   // ─── Add new God categories below ───
 ];
 
 /** Returns the mantras belonging to a given god id */
-function getMantrasForGod(godId) {
+export function getMantrasForGod(godId) {
   return MANTRAS.filter(m => m.theme === godId);
 }
