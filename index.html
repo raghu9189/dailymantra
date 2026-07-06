@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>మంత్ర సాధన – Divine Mantra Practice</title>
+  <meta name="description" content="A beautiful spiritual app for daily Hindu mantra chanting practice. Features mantras for Lord Shiva, Rama, Krishna, Ganesha, Hanuman, and Goddess Gayatri in Telugu and English." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Noto+Serif+Telugu:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Ambient particles -->
+  <div id="particles" aria-hidden="true"></div>
+
+  <!-- ── Header (always visible) ── -->
+  <header class="app-header" id="top">
+    <div class="header-inner">
+      <div class="header-om">🕉️</div>
+      <h1 class="header-title">మంత్ర సాధన</h1>
+      <p class="header-subtitle">Daily Divine Mantra Practice</p>
+    </div>
+    <div class="header-diya" aria-hidden="true">
+      <span class="diya">🪔</span>
+      <span class="diya">🪔</span>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       SCREEN 1 – God Selection
+       ════════════════════════════════════════ -->
+  <div id="god-screen" class="app-screen active">
+    <div class="god-screen-intro">
+      <p class="god-screen-label">దేవతను ఎంచుకోండి</p>
+      <p class="god-screen-sublabel">Choose your deity to begin</p>
+    </div>
+    <!-- God cards injected by godNav.js -->
+    <div id="god-grid" class="god-grid"></div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       SCREEN 2 – Mantra View
+       ════════════════════════════════════════ -->
+  <div id="mantra-screen" class="app-screen">
+
+    <!-- Compact selected-god bar + back button (injected by godNav.js) -->
+    <div id="selected-god-bar" class="selected-god-bar"></div>
+
+    <!-- Mantra nav pills (filtered to selected god, injected by renderer.js) -->
+    <nav class="deity-nav" id="deity-nav" aria-label="Select mantra"></nav>
+
+    <!-- All mantra sections (pre-rendered; only active shown) -->
+    <main class="main-content">
+      <div id="mantra-container"></div>
+    </main>
+
+    <!-- General Tips -->
+    <section class="general-tips" id="general-tips" aria-label="General Chanting Tips">
+      <div class="tips-inner">
+        <h2 class="tips-heading">🌺 సాధారణ సూచనలు</h2>
+        <p class="tips-subheading">General Tips for Daily Practice</p>
+        <div class="tips-grid">
+          <div class="tip-item">
+            <span class="tip-icon">🛁</span>
+            <p>స్నానం చేసిన తరువాత జపించడం ఉత్తమం<br/><em>Chant after bathing whenever possible</em></p>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon">📍</span>
+            <p>ఒకే స్థలంలో ప్రతిరోజూ జపించండి<br/><em>Practice in the same place consistently</em></p>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon">⏰</span>
+            <p>ఒకే సమయాన్ని పాటిస్తే ఏకాగ్రత పెరుగుతుంది<br/><em>A consistent time helps the mind focus</em></p>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon">📿</span>
+            <p>రుద్రాక్ష లేదా తులసి మాల ఉపయోగించవచ్చు<br/><em>Use a Rudraksha or Tulsi mala</em></p>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon">📵</span>
+            <p>జపం చేసేటప్పుడు ఫోన్, టీవీ దూరంగా ఉంచండి<br/><em>Avoid distractions during chanting</em></p>
+          </div>
+          <div class="tip-item">
+            <span class="tip-icon">🙏</span>
+            <p>మంత్రం కంటే <strong>భక్తి, శ్రద్ధ, ధర్మాచరణ</strong> ముఖ్యమైనవి<br/><em>Devotion and righteous living matter most</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>🕉️ సర్వే జనా సుఖినో భవంతు 🕉️</p>
+      <p><em>May all beings be happy and at peace</em></p>
+    </footer>
+
+  </div><!-- /mantra-screen -->
+
+  <!--
+    Script load order — do NOT change
+    1. gods.js    – god category data
+    2. mantras.js – mantra data
+    3. renderer.js– builds HTML from data
+    4. counter.js – chant counter logic
+    5. nav.js     – mantra pill navigation
+    6. godNav.js  – god selection screen
+    7. particles.js
+    8. app.js     – entry point
+  -->
+  <script src="js/data/gods.js"></script>
+  <script src="js/data/mantras.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/godNav.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
