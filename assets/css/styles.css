@@ -36,6 +36,9 @@
   --color-saraswati:        #c084fc;
   --color-saraswati-glow:   rgba(192,132,252,0.5);
   --color-saraswati-light:  #d8b4fe;
+  --color-lakshmi:          #ec4899;
+  --color-lakshmi-glow:     rgba(236,72,153,0.5);
+  --color-lakshmi-light:    #fbcfe8;
   --font-display:        'Cinzel', serif;
   --font-telugu:         'Noto Serif Telugu', serif;
   --font-body:           'Inter', sans-serif;
@@ -301,6 +304,7 @@ body {
 .hanuman-glow{ background: conic-gradient(from 0deg, transparent 0%, var(--color-hanuman-glow) 25%, transparent 50%, var(--color-hanuman-glow) 75%, transparent 100%); }
 .gayatri-glow{ background: conic-gradient(from 0deg, transparent 0%, var(--color-gayatri-glow) 25%, transparent 50%, var(--color-gayatri-glow) 75%, transparent 100%); }
 .saraswati-glow{ background: conic-gradient(from 0deg, transparent 0%, var(--color-saraswati-glow) 25%, transparent 50%, var(--color-saraswati-glow) 75%, transparent 100%); }
+.lakshmi-glow{ background: conic-gradient(from 0deg, transparent 0%, var(--color-lakshmi-glow) 25%, transparent 50%, var(--color-lakshmi-glow) 75%, transparent 100%); }
 
 @keyframes rotateGlow {
   from { transform: rotate(0deg); }
@@ -354,6 +358,7 @@ body {
 .hanuman-badge{ background: rgba(239,68,68,0.15);   color: var(--color-hanuman-light); border: 1px solid rgba(239,68,68,0.35);  }
 .gayatri-badge{ background: rgba(245,158,11,0.15);  color: var(--color-gayatri-light); border: 1px solid rgba(245,158,11,0.35); }
 .saraswati-badge{ background: rgba(192,132,252,0.15); color: var(--color-saraswati-light); border: 1px solid rgba(192,132,252,0.35); }
+.lakshmi-badge{ background: rgba(236,72,153,0.15); color: var(--color-lakshmi-light); border: 1px solid rgba(236,72,153,0.35); }
 
 /* ─── Mantra Card ─── */
 .mantra-card {
@@ -384,6 +389,7 @@ body {
 .hanuman-card::before { background: linear-gradient(90deg, transparent, var(--color-hanuman), transparent); }
 .gayatri-card::before { background: linear-gradient(90deg, transparent, var(--color-gayatri), transparent); }
 .saraswati-card::before { background: linear-gradient(90deg, transparent, var(--color-saraswati), transparent); }
+.lakshmi-card::before { background: linear-gradient(90deg, transparent, var(--color-lakshmi), transparent); }
 
 .mantra-label-row {
   display: flex;

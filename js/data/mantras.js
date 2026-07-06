@@ -736,4 +736,94 @@ export const MANTRAS = [
       'ఈ శ్లోకం తరువాత "ఓం ఐం సరస్వత్యై నమః" మంత్రాన్ని 108 సార్లు జపించవచ్చు'
     ],
   },
+  {
+    id:            'om-namo-narayanaya',
+    theme:         'vishnu',
+    number:        'మంత్రం - 16',
+    deity:         'Lord Vishnu',
+    nameTE:        'ఓం నమో నారాయణాయ',
+    navLabel:      'ఓం నమో నారాయణాయ\nOm Namo Narayanaya',
+    navIcon:       '🪷',
+    image:         'assets/images/om-namo-narayanaya.png',
+    badge:         'Maha Mantra',
+    mantraTE:      'ఓం నమో నారాయణాయ',
+    mantraEN:      'Om Namo Narayanaya',
+    largeText:     true,
+    defaultTarget: 108,
+    targets:       [11, 21, 54, 108],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం పూజ అనంతరం',
+      'సాయంత్రం',
+      'ఏకాదశి, గురువారం రోజుల్లో'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 108, style: 'count-high' }
+    ],
+    benefitsTE: [
+      'కుటుంబంలో శాంతి',
+      'ఐశ్వర్యం కోసం ప్రార్థన',
+      'దైవ రక్షణ',
+      'కుటుంబ సభ్యుల శ్రేయస్సు',
+      'ఆధ్యాత్మిక పురోగతి'
+    ],
+    benefitsEN: [
+      'Peace in the family',
+      'Prayer for prosperity',
+      'Divine protection',
+      'Welfare of family members',
+      'Spiritual growth'
+    ],
+    tips: [
+      'ప్రతిరోజూ 108 సార్లు జపించడం ఎంతో శ్రేష్ఠం',
+      'తులసి మాలతో జపించడం మంచిది',
+      'శ్రీ మహావిష్ణువు లేదా శ్రీకృష్ణుని పటం ముందు పఠించాలి'
+    ],
+  },
+  {
+    id:            'mahalakshmi-mantra',
+    theme:         'lakshmi',
+    number:        'మంత్రం - 17',
+    deity:         'Goddess Lakshmi',
+    nameTE:        'ఓం శ్రీం మహాలక్ష్మ్యై నమః',
+    navLabel:      'మహాలక్ష్మి మంత్రం\nMahalakshmi Mantra',
+    navIcon:       '🌸',
+    image:         'assets/images/lakshmi.png',
+    badge:         'Prosperity Mantra',
+    mantraTE:      'ఓం శ్రీం మహాలక్ష్మ్యై నమః',
+    mantraEN:      'Om Shreem Mahalakshmyai Namah',
+    largeText:     true,
+    defaultTarget: 108,
+    targets:       [11, 21, 54, 108],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం పూజ అనంతరం',
+      'సాయంత్రం (గోధూళి వేళ)',
+      'శుక్రవారం, పౌర్ణమి, దీపావళి రోజుల్లో'
+    ],
+    countBadges: [
+      { value: 11, style: 'count-low' },
+      { value: 108, style: 'count-high' }
+    ],
+    benefitsTE: [
+      'ఐశ్వర్యం వృద్ధి చెందుతుంది',
+      'ఆर्थिक స్థిరత్వం కలుగుతుంది',
+      'కుటుంబ సౌభాగ్యం లభిస్తుంది',
+      'జీవితంలో సంతృప్తి, ఆనందం చేకూరుతాయి',
+      'లక్ష్మీదేవి సంపూర్ణ అనుగ్రహం'
+    ],
+    benefitsEN: [
+      'Attracts wealth and prosperity',
+      'Brings financial stability',
+      'Ensures family well-being',
+      'Provides contentment and happiness',
+      'Invokes the blessings of Goddess Lakshmi'
+    ],
+    tips: [
+      'శుక్రవారం పూజలో తప్పక జపించాలి',
+      'స్పటిక మాల లేదా తామర గింజల మాలతో జపిస్తే విశేష ఫలితం',
+      'లక్ష్మీదేవి చిత్రపటం ముందు దీపం వెలిగించి, ఎర్రటి పూలు లేదా తామర పూలు సమర్పించాలి'
+    ],
+  },
 ];

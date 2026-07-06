@@ -75,6 +75,15 @@ export const GODS = [
     desc:   'Goddess of Knowledge & Arts',
     descTE: 'చదువుల తల్లి, విద్యాదేవత',
   },
+  {
+    id:     'lakshmi',
+    name:   'Goddess Lakshmi',
+    nameTE: 'మహాలక్ష్మి',
+    icon:   '🌸',
+    image:  'assets/images/lakshmi.png',
+    desc:   'Goddess of Wealth & Prosperity',
+    descTE: 'సిరి సంపదల తల్లి',
+  },
   // ─── Add new God categories below ───
 ];
 
