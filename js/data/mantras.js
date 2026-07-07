@@ -826,4 +826,59 @@ export const MANTRAS = [
       'లక్ష్మీదేవి చిత్రపటం ముందు దీపం వెలిగించి, ఎర్రటి పూలు లేదా తామర పూలు సమర్పించాలి'
     ],
   },
+  {
+    id:            'shiva-panchakshari-stotram',
+    theme:         'shiva',
+    number:        'మంత్రం - 18',
+    deity:         'Lord Shiva',
+    nameTE:        'శివ పంచాక్షరి స్తోత్రం',
+    navLabel:      'Panchakshari\nStotram',
+    navIcon:       '🔱',
+    image:         'assets/images/shiva.png',
+    badge:         'Panchakshari Stotram',
+    mantraTE:      'ఓం నమః శివాయ శివాయ నమః ఓం\nఓం నమః శివాయ శివాయ నమః ఓం\n\nనాగేంద్రహారాయ త్రిలోచనాయ\nభస్మాంగరాగాయ మహేశ్వరాయ ।\nనిత్యాయ శుద్ధాయ దిగంబరాయ\nతస్మై "న" కారాయ నమః శివాయ ॥ 1 ॥\n\nమందాకినీ సలిల చందన చర్చితాయ\nనందీశ్వర ప్రమథనాథ మహేశ్వరాయ ।\nమందార ముఖ్య బహుపుష్ప సుపూజితాయ\nతస్మై "మ" కారాయ నమః శివాయ ॥ 2 ॥\n\nశివాయ గౌరీ వదనాబ్జ బృంద\nసూర్యాయ దక్షాధ్వర నాశకాయ ।\nశ్రీ నీలకంఠాయ వృషభధ్వజాయ\nతస్మై "శి" కారాయ నమః శివాయ ॥ 3 ॥\n\nవశిష్ఠ కుంభోద్భవ గౌతమార్య\nమునీంద్ర దేవార్చిత శేఖరాయ ।\nచంద్రార్క వైశ్వానర లోచనాయ\nతస్మై "వ" కారాయ నమః శివాయ ॥ 4 ॥\n\nయజ్ఞ-స్వరూపాయ జటాధరాయ\nపినాక హస్తాయ సనాతనాయ ।\nదివ్యాయ దేవాయ దిగంబరాయ\nతస్మై "య" కారాయ నమః శివాయ ॥ 5 ॥\n\nపంచాక్షరమిదం పుణ్యం యః పఠేచ్ఛివ సన్నిధౌ ।\nశివలోకమవాప్నోతి శివేన సహ మోదతే ॥',
+    mantraEN:      'Om Namah Shivaya Shivaya Namah Om\nOm Namah Shivaya Shivaya Namah Om\n\nNagendra Haraya Trilochanaya\nBhasmanga Ragaya Maheshwaraya\nNityaya Shuddhaya Digambaraya\nTasmai "Na" Karaya Namah Shivaya || 1 ||\n\nMandakini Salila Chandana Charchitaya\nNandeeshwara Pramathanatha Maheshwaraya\nMandara Mukhya Bahupushpa Supujitaya\nTasmai "Ma" Karaya Namah Shivaya || 2 ||\n\nShivaya Gouri Vadanabja Brunda\nSuryaya Dakshadhvara Nashakaya\nSri Neelakanthaya Vrushabhadhwajaya\nTasmai "Shi" Karaya Namah Shivaya || 3 ||\n\nVashishtha Kumbhodbhava Gautamarya\nMuneendra Devarchita Shekharaya\nChandrarka Vaishwanara Lochanaya\nTasmai "Va" Karaya Namah Shivaya || 4 ||\n\nYagna Swarupaya Jatadharaya\nPinaka Hastaya Sanatanaya\nDivyaya Devaya Digambaraya\nTasmai "Ya" Karaya Namah Shivaya || 5 ||\n\nPanchaksharamidam Punyam Yah Pathet Shiva Sannidhau\nShivalokam Avapnoti Shivena Saha Modate',
+    largeText:     false,
+    defaultTarget: 1,
+    targets:       [1, 3, 11],
+    bestTime: [
+      'బ్రహ్మ ముహూర్తం',
+      'ఉదయం స్నానం తరువాత',
+      'సాయంత్రం ప్రదోష కాలం',
+      'సోమవారం',
+      'మహాశివరాత్రి'
+    ],
+    countBadges: [
+      { value: 1, style: 'count-low' },
+      { value: 3, style: 'count-mid' },
+      { value: 11, style: 'count-high' }
+    ],
+    benefitsTE: [
+      'శివభక్తి మరింత గాఢమవుతుంది',
+      'మనస్సుకు ప్రశాంతత కలుగుతుంది',
+      'అహంకారం, కోపం వంటి దోషాలను తగ్గించడానికి ఆధ్యాత్మిక సాధనగా ఉపయోగపడుతుంది',
+      'ధ్యానంలో ఏకాగ్రత పెరుగుతుంది',
+      'శివపంచాక్షర మంత్రంపై భక్తి మరియు అవగాహన పెరుగుతుంది',
+      'ఆధ్యాత్మిక పురోగతికి దోహదపడుతుంది',
+      'కుటుంబ శాంతి మరియు మానసిక స్థిరత్వం కోసం భక్తులు దీనిని పారాయణం చేస్తారు',
+      'ఈ స్తోత్రంలోని ఐదు శ్లోకాలు "న", "మ", "శి", "వ", "య" అనే అక్షరాలను మహిమాపరుస్తాయి'
+    ],
+    benefitsEN: [
+      'Deepens devotion to Lord Shiva',
+      'Brings peace and mental clarity',
+      'Supports inner purification and self-discipline',
+      'Improves concentration during meditation',
+      'Helps devotees contemplate the meaning of the sacred Panchakshari Mantra',
+      'Encourages spiritual growth',
+      'Traditionally recited for peace, protection, and divine grace',
+      'Each verse glorifies one syllable of the mantra: Na-Ma-Shi-Va-Ya'
+    ],
+    tips: [
+      'పారాయణానికి ముందు "ఓం నమః శివాయ" మంత్రాన్ని 108 సార్లు జపించవచ్చు',
+      'రుద్రాక్ష మాలతో జపించడం సంప్రదాయంలో ప్రాచుర్యం పొందింది',
+      'శివలింగానికి అభిషేకం చేసి ఈ స్తోత్రం పారాయణం చేస్తే మరింత భక్తి భావం కలుగుతుంది',
+      'బిల్వదళాలు సమర్పించడం శివారాధనలో శుభప్రదంగా భావిస్తారు',
+      'ప్రతి సోమవారం లేదా ప్రదోష సమయంలో దీనిని నిత్య పారాయణంగా చేసుకోవచ్చు'
+    ],
+  },
 ];

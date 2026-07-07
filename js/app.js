@@ -43,6 +43,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // 6. Time-based greeting
   setGreeting();
 
+  // 7. Date & Week display
+  initDateDisplay();
+
   // 7. Shimmer effect on mantra text tap
   initShimmer();
 
@@ -61,6 +64,25 @@ function setGreeting() {
 
   const subtitle = document.querySelector('.header-subtitle');
   if (subtitle) subtitle.textContent = `${greeting} • Daily Divine Mantra Practice`;
+}
+
+/* ─── Date & Week Display ─── */
+function initDateDisplay() {
+  const dateEl = document.getElementById('date-text');
+  const weekEl = document.getElementById('week-text-te');
+  if (!dateEl || !weekEl) return;
+
+  const now = new Date();
+  
+  // Format Date: 07 Jul 26
+  const day = String(now.getDate()).padStart(2, '0');
+  const month = now.toLocaleString('en-US', { month: 'short' });
+  const year = String(now.getFullYear()).slice(-2);
+  dateEl.textContent = `${day} ${month} ${year}`;
+  
+  // Format Week in Telugu
+  const teluguDays = ['ఆదివారం', 'సోమవారం', 'మంగళవారం', 'బుధవారం', 'గురువారం', 'శుక్రవారం', 'శనివారం'];
+  weekEl.textContent = teluguDays[now.getDay()];
 }
 
 /* ─── Tap-shimmer on mantra text ─── */
