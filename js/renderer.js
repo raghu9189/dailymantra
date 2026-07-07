@@ -31,14 +31,18 @@ function buildTargetPills(mantra) {
   }).join('');
 }
 
-/* ── Nav Pill ── */
-function buildNavPill(mantra, isFirst) {
-  const activeClass = isFirst ? ' active' : '';
-  const label = mantra.navLabel.replace(/\n/g, '<br/>');
+/* ── Mantra Selection Card ── */
+function buildMantraCard(mantra) {
+  const t = mantra.theme;
+  const label = mantra.navLabel.replace(/\n/g, ' ');
   return `
-    <button class="nav-pill${activeClass}" data-target="${mantra.id}" id="nav-${mantra.id}">
-      <span class="nav-icon">${mantra.navIcon}</span>
-      <span class="nav-label">${label}</span>
+    <button class="mantra-card-btn ${t}-theme" data-mantra="${mantra.id}">
+      <div class="mc-icon-wrap">${mantra.navIcon}</div>
+      <div class="mc-info">
+        <h3 class="mc-title">${mantra.nameTE}</h3>
+        <p class="mc-subtitle">${label}</p>
+        <span class="mc-badge">${mantra.badge}</span>
+      </div>
     </button>`;
 }
 
@@ -144,14 +148,14 @@ function renderAllSections() {
 }
 
 /**
- * Render nav pills filtered to a specific god's mantras.
+ * Render beautiful mantra cards for a specific god.
  * Called by godNav.js whenever a god is selected.
  */
-export function renderMantraNavForGod(godId) {
+export function renderMantraSelectionGridForGod(godId) {
   const mantras = getMantrasForGod(godId);
-  const nav     = document.getElementById('deity-nav');
-  if (!nav) return;
-  nav.innerHTML = mantras.map((m, i) => buildNavPill(m, i === 0)).join('');
+  const grid = document.getElementById('mantra-selection-grid');
+  if (!grid) return;
+  grid.innerHTML = mantras.map(m => buildMantraCard(m)).join('');
 }
 
 /** Entry point — pre-renders all sections */

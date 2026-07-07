@@ -10,13 +10,14 @@
  */
 
 import { GODS, getMantrasForGod } from './data/gods.js';
-import { renderMantraNavForGod } from './renderer.js';
+import { renderMantraSelectionGridForGod } from './renderer.js';
 
 let activeGodId = null;
 
 export function initGodNav() {
   renderGodGrid();
   bindGodGridEvents();
+  bindMantraSelectionEvents();
   bindBackButton();
 }
 
@@ -67,16 +68,34 @@ function selectGod(godId) {
   // Render the compact god header bar
   renderSelectedGodBar(god);
 
-  // Rebuild mantra nav pills for only this god's mantras
-  renderMantraNavForGod(godId);
+  // Rebuild mantra selection grid for only this god's mantras
+  renderMantraSelectionGridForGod(godId);
 
-  // Hide all sections; show first of this god
-  const godMantras = getMantrasForGod(godId);
+  // Transition screens to mantra selection screen
+  showScreen('mantra-selection-screen');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Haptic on mobile
+  if (navigator.vibrate) navigator.vibrate(20);
+}
+
+/* ── Handle mantra card clicks ── */
+function bindMantraSelectionEvents() {
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.mantra-card-btn');
+    if (!btn) return;
+    selectMantra(btn.dataset.mantra);
+  });
+}
+
+function selectMantra(mantraId) {
+  // Hide all sections; show only this mantra
   document.querySelectorAll('.mantra-section').forEach(s => s.classList.remove('active'));
-  if (godMantras.length > 0) {
-    const first = document.getElementById(godMantras[0].id);
-    if (first) first.classList.add('active');
-  }
+  const targetSection = document.getElementById(mantraId);
+  if (targetSection) targetSection.classList.add('active');
+
+  // Render back bar in mantra-screen
+  renderSelectedMantraBar();
 
   // Transition screens
   showScreen('mantra-screen');
@@ -115,7 +134,32 @@ function bindBackButton() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       activeGodId = null;
     }
+    if (e.target.closest('#btn-back-mantras')) {
+      showScreen('mantra-selection-screen');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   });
+}
+
+function renderSelectedMantraBar() {
+  const bar = document.getElementById('selected-mantra-bar');
+  if (!bar) return;
+  const god = GODS.find(g => g.id === activeGodId);
+  if (!god) return;
+
+  bar.innerHTML = `
+    <button class="back-btn" id="btn-back-mantras" aria-label="Back to mantras">
+      <span class="back-arrow">←</span>
+      <span>Mantras</span>
+    </button>
+    <div class="selected-god-identity">
+      <img src="${god.image}" alt="${god.name}" class="selected-god-thumb" />
+      <div>
+        <p class="selected-god-name">${god.name}</p>
+        <p class="selected-god-name-te">${god.nameTE}</p>
+      </div>
+      <span class="selected-god-icon">${god.icon}</span>
+    </div>`;
 }
 
 /* ── Screen switcher ── */

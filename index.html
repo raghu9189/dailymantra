@@ -68,15 +68,28 @@
   </div>
 
   <!-- ════════════════════════════════════════
-       SCREEN 2 – Mantra View
+       SCREEN 2 – Mantra Selection
+       ════════════════════════════════════════ -->
+  <div id="mantra-selection-screen" class="app-screen">
+    <!-- Compact selected-god bar + back button (injected by godNav.js) -->
+    <div id="selected-god-bar" class="selected-god-bar"></div>
+    
+    <div class="mantra-selection-intro">
+      <p class="mantra-selection-label">మంత్రాన్ని ఎంచుకోండి</p>
+      <p class="mantra-selection-sublabel">Choose a mantra to practice</p>
+    </div>
+
+    <!-- Beautiful Mantra Cards grid (injected by renderer.js) -->
+    <div id="mantra-selection-grid" class="mantra-selection-grid"></div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       SCREEN 3 – Mantra View
        ════════════════════════════════════════ -->
   <div id="mantra-screen" class="app-screen">
 
-    <!-- Compact selected-god bar + back button (injected by godNav.js) -->
-    <div id="selected-god-bar" class="selected-god-bar"></div>
-
-    <!-- Mantra nav pills (filtered to selected god, injected by renderer.js) -->
-    <nav class="deity-nav" id="deity-nav" aria-label="Select mantra"></nav>
+    <!-- Back to mantras bar (injected by renderer.js or godNav.js) -->
+    <div id="selected-mantra-bar" class="selected-god-bar"></div>
 
     <!-- All mantra sections (pre-rendered; only active shown) -->
     <main class="main-content">
